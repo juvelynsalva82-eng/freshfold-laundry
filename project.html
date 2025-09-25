@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FreshFold Laundry</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+      background: #f0f8ff; /* very light blue background */
+      color: #004b87; /* dark blue for text */
+      line-height: 1.6;
+    }
+    nav {
+      background: #0074D9; /* primary blue */
+      padding: 15px;
+      text-align: center;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+    nav a {
+      color: #ffffff;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+      font-size: 1.1rem;
+      transition: color 0.3s;
+    }
+    nav a:hover {
+      color: #b3d9ff; /* lighter blue highlight */
+    }
+    section {
+      padding: 60px 20px;
+      min-height: 100vh;
+    }
+    h1 {
+      text-align: center;
+      margin-bottom: 20px;
+      color: #004b87; /* dark blue */
+    }
+    p {
+      text-align: center;
+      font-size: 1.2rem;
+    }
+    .container {
+      max-width: 900px;
+      margin: auto;
+    }
+    /* Contact form */
+    form {
+      background: #ffffff;
+      padding: 30px;
+      border-radius: 12px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    }
+    label {
+      display: block;
+      margin: 10px 0 5px;
+    }
+    input, textarea {
+      width: 100%;
+      padding: 10px;
+      margin-bottom: 15px;
+      border: 1px solid #0074D9;
+      border-radius: 8px;
+      font-size: 1rem;
+    }
+    button {
+      background: #0074D9;
+      color: white;
+      padding: 12px;
+      border: none;
+      border-radius: 8px;
+      width: 100%;
+      font-size: 1rem;
+      cursor: pointer;
+      transition: background 0.3s;
+    }
+    button:hover {
+      background: #004b87;
+    }
+    /* Photo gallery */
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+    .gallery-item {
+      position: relative;
+      overflow: hidden;
+      border-radius: 12px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    }
+    .gallery img {
+      width: 100%;
+      display: block;
+      transition: transform 0.3s;
+    }
+    .gallery-item:hover img {
+      transform: scale(1.05);
+    }
+    .overlay {
+      position: absolute;
+      bottom: 0;
+      background: rgba(0, 74, 135, 0.8); /* dark blue overlay */
+      color: #fff;
+      width: 100%;
+      text-align: center;
+      padding: 10px;
+      font-size: 1.1rem;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#about">About Us</a>
+    <a href="#contact">Contact</a>
+    <a href="#photos">Gallery</a>
+  </nav>
+
+  <!-- Home Section -->
+  <section id="home">
+    <h1>Welcome to FreshFold Laundry 🧺</h1>
+    <p>Your trusted partner for clean, fresh, and neatly folded clothes every time.</p>
+  </section>
+
+  <!-- About Us Section -->
+  <section id="about">
+    <div class="container">
+      <h1>About Us 🧼</h1>
+      <p>
+        At <strong>FreshFold Laundry</strong>, we make laundry day effortless.  
+        Our mission is to provide high-quality washing, drying, and folding services 
+        that give you more time for the things that matter most.  
+      </p>
+      <p>
+        We use eco-friendly detergents, modern equipment, and expert care 
+        to keep your clothes looking and feeling their best.  
+      </p>
+      <p>
+        From everyday laundry to delicate fabrics, uniforms, and bulky items,  
+        we handle it all with precision and care.  
+      </p>
+      <p>
+        Whether you drop off your clothes or schedule a pickup,  
+        we promise freshness, cleanliness, and convenience.  
+      </p>
+      <p><em>Fresh clothes, folded with care — that’s the FreshFold promise.</em></p>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact">
+    <div class="container">
+      <h1>Contact Us 📩</h1>
+      <form>
+        <label for="name">Your Name</label>
+        <input type="text" id="name" placeholder="Enter your name" required>
+
+        <label for="email">Your Email</label>
+        <input type="email" id="email" placeholder="Enter your email" required>
+
+        <label for="message">Message</label>
+        <textarea id="message" rows="5" placeholder="Write your message"></textarea>
+
+        <button type="submit">Send Message</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Photos Section -->
+  <section id="photos">
+    <div class="container">
+      <h1>Our Laundry Gallery 🧺</h1>
+      <div class="gallery">
+        <div class="gallery-item">
+          <img src="c:/Users/User/Downloads/images (1).jpg" alt="Laundry Machines">
+          <div class="overlay">Laundry Machines</div>
+        </div>
+        <div class="gallery-item">
+          <img src="c:/Users/User/Downloads/image-asset.jpeg" alt="Wash and Fold Service">
+          <div class="overlay">Wash & Fold</div>
+        </div>
+        <div class="gallery-item">
+          <img src="c:/Users/User/Downloads/images (2).jpg" alt="Ironing Service">
+          <div class="overlay">Ironing</div>
+        </div>
+        <div class="gallery-item">
+          <img src="c:/Users/User/Downloads/what-is-dry-cleaning.jpg" alt="Dry Cleaning">
+          <div class="overlay">Dry Cleaning</div>
+        </div>
+        <div class="gallery-item">
+          <img src="c:/Users/User/Downloads/happy-woman-receiving-clothes-coming-600nw-2479227191.webp" alt="Laundry Delivery">
+          <div class="overlay">Delivery Service</div>
+        </div>
+        <div class="gallery-item">
+          <img src="c:/Users/User/Downloads/green-laundry-room.webp" alt="Eco-Friendly Laundry">
+          <div class="overlay">Eco-Friendly</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</body>
+</html>
